@@ -1,12 +1,6 @@
-import { moreOnTheTrail, verticals, type Vertical } from './data/verticals';
+import { verticals, type Vertical } from './data/verticals';
 
 const HELP_PAL_COLLECTION_URL = 'https://help-pal-apps.com/apps/';
-
-function formatList(items: string[]): string {
-  if (items.length <= 1) return items[0] ?? '';
-  if (items.length === 2) return `${items[0]} and ${items[1]}`;
-  return `${items.slice(0, -1).join(', ')}, and ${items[items.length - 1]}`;
-}
 
 function VerticalCard({ vertical }: { vertical: Vertical }) {
   const isLive = vertical.status === 'live';
@@ -25,7 +19,7 @@ function VerticalCard({ vertical }: { vertical: Vertical }) {
         <div className="vertical-card__top">
           <h2>{vertical.name}</h2>
           <span className={isLive ? 'badge badge--live' : 'badge badge--soon'}>
-            {isLive ? 'Live' : 'Coming soon'}
+            {isLive ? 'Live' : 'Later'}
           </span>
         </div>
         <p className="vertical-card__scope">{vertical.scope}</p>
@@ -33,7 +27,7 @@ function VerticalCard({ vertical }: { vertical: Vertical }) {
         {isLive ? (
           <span className="vertical-card__go">Come on in →</span>
         ) : (
-          <span className="vertical-card__wait">Hang tight, y’all.</span>
+          <span className="vertical-card__wait"></span>
         )}
       </div>
     </>
@@ -180,16 +174,6 @@ function StoriesSection() {
         <a href="/articles.html">World of the Strange articles</a>, or learn{' '}
         <a href="/about.html">more about Poss Jonah</a>.
       </p>
-      <h3 className="stories__subhead">The best-of rankings</h3>
-      <p className="section-note">
-        Poss Jonah also runs a family of free, fan-driven rankings. Best Tea
-        started it with Southern iced tea, city by city across the South. The
-        trail now covers pizza, burgers, steak, hot dogs, BBQ, fried chicken,
-        seafood, Chinese, Mexican, fast food, burritos, tacos and egg rolls
-        across the United States. Visitors nominate the places they love and
-        cheer for their favorites. The rankings only celebrate the good spots;
-        there are no “worst of” lists.
-      </p>
     </section>
   );
 }
@@ -200,7 +184,7 @@ function BooksSection() {
       <h2 id="books-heading" className="section-title">
         Poss Jonah books
       </h2>
-      <p className="section-note">Christmas hardcovers, picture books, and coloring books from Poss Jonah. The hardcovers usually ship in about 8–9 days as of Nov 16, so order soon if a copy is meant to be under the tree.</p>
+      <p className="section-note">Christmas hardcovers, picture books, coloring books and homeschool workbooks from Poss Jonah. Every book has its own page on this site with what is inside, who it suits and the page count. The books are printed and sold by Amazon.</p>
       <div className="book-grid">
         {BOOKS.map((b) => (
           <article className="book-card" key={b.href}>
@@ -267,7 +251,7 @@ export default function App() {
             </span>
             <span className="brand__text">
               <span className="brand__name">Poss Jonah</span>
-              <span className="brand__by">Best-of rankings, with a lamppost</span>
+              <span className="brand__by">True stories, books and best-of rankings</span>
             </span>
           </div>
           <nav className="site-header__links">
@@ -295,24 +279,33 @@ export default function App() {
             />
           </div>
           <p className="eyebrow">Hey y’all — I’m Poss Jonah</p>
-          <h1>Find the best of everything</h1>
+          <h1>True stories that sound too strange to be real</h1>
           <p className="lede">
-            I wander town to town huntin’ the good stuff. Tea’s live for the South,
-            and the rest of the trail — pizza, BBQ, chicken, seafood, burgers, and
-            more — is live nationwide. Pick a ranking and cheer your favorites.
+            Odd history, real animals that sound made up, old legends and
+            curious science, each told short and checked against published
+            sources. Read the stories, watch the videos, find a Poss Jonah book,
+            or cheer for the best tea, pizza and barbecue in your town.
           </p>
           <p className="lede">
-            <a href="/articles.html">Read the World of the Strange articles →</a>
+            <a href="/episodes/">Start with the stories →</a>
           </p>
         </section>
 
+
+        <StoriesSection />
+
+        <BooksSection />
+
         <section className="verticals" aria-labelledby="verticals-heading">
           <h2 id="verticals-heading" className="section-title">
-            What’s on the trail
+            Best-of rankings
           </h2>
           <p className="section-note">
-            Best Tea covers the South. Everything else below is live nationwide —
-            tap a card and go cheer.
+            Poss Jonah also runs free, fan-driven rankings of favorite local
+            spots. Best Tea covers Southern cities; the others cover cities
+            across the United States. Each site has a short field guide to its
+            food, and visitors nominate the places they love and cheer for their
+            favorites. There are no downvotes and no “worst of” lists.
           </p>
           <div className="vertical-grid">
             {verticals.map((vertical) => (
@@ -320,17 +313,6 @@ export default function App() {
             ))}
           </div>
         </section>
-
-        <StoriesSection />
-
-        <BooksSection />
-
-        <aside className="more-trail" aria-label="More rankings on the way">
-          <p>
-            And I ain’t done — {formatList(moreOnTheTrail)} are waitin’ their
-            turn too.
-          </p>
-        </aside>
       </main>
 
       <footer className="site-footer">
@@ -368,7 +350,7 @@ export default function App() {
           </p>
         </nav>
         <p className="site-footer__fine">
-          Tea is Southern. The rest of the trail is national — all live now.
+          Series by Poss Jonah.
         </p>
       </footer>
     </div>
