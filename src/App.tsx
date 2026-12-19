@@ -220,6 +220,9 @@ function BooksSection() {
       <a className="books__free" href="/christian-books-for-kids-and-families.html">
         <span aria-hidden="true">✝️</span> Christian books &amp; Christmas nativity gifts
       </a>
+      <a className="books__free" href="/clean-southern-romance.html">
+        <span aria-hidden="true">💛</span> Clean small-town Southern romance novels
+      </a>
       <a className="books__free" href="/coloring-pages.html">
         <span aria-hidden="true">🖍️</span> Free coloring pages to print
       </a>
@@ -331,6 +334,8 @@ export default function App() {
           </a>
           {' · '}
           <a href="/books.html">Books</a>
+          {' · '}
+          <a href="/clean-southern-romance.html">Clean Southern romance</a>
           {' · '}
           <a href="https://help-pal-apps.com">Free Help-Pal apps</a>
           {' · '}
