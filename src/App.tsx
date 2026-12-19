@@ -220,6 +220,9 @@ function BooksSection() {
       <a className="books__free" href="/christian-books-for-kids-and-families.html">
         <span aria-hidden="true">✝️</span> Christian books &amp; Christmas nativity gifts
       </a>
+      <a className="books__free" href="/bible-study-books.html">
+        <span aria-hidden="true">📖</span> Bible study books &amp; devotionals
+      </a>
       <a className="books__free" href="/clean-southern-romance.html">
         <span aria-hidden="true">💛</span> Clean small-town Southern romance novels
       </a>
@@ -334,6 +337,8 @@ export default function App() {
           </a>
           {' · '}
           <a href="/books.html">Books</a>
+          {' · '}
+          <a href="/bible-study-books.html">Bible study books</a>
           {' · '}
           <a href="/clean-southern-romance.html">Clean Southern romance</a>
           {' · '}
