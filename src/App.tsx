@@ -256,6 +256,8 @@ export default function App() {
           </div>
           <nav className="site-header__links">
             <a className="site-header__books" href="/books.html">📚 Books</a>{' '}<a className="site-header__books" href="/episodes/">🎬 Videos</a>
+            <a className="site-header__books" href="/dad-jokes.html">😂 Dad Jokes</a>
+            <a className="site-header__books" href="/reviews.html">⭐ Poss Picks</a>
             <a className="site-header__books" href="https://shop.possjonah.com">🛍️ Shop</a>
             <a className="site-header__apps" href="https://help-pal-apps.com">Free Help-Pal apps</a>
           </nav>
@@ -336,7 +338,7 @@ export default function App() {
           {' · '}
           <a href="/about.html">About</a>
           {' · '}
-          <a href="/episodes/">Videos</a>{' · '}<a href="/contact.html">Contact</a>{' · '}<a href="/privacy.html">Privacy</a>{' · '}<a href="/terms.html">Terms</a>
+          <a href="/episodes/">Videos</a>{' · '}<a href="/dad-jokes.html">Dad Jokes</a>{' · '}<a href="/reviews.html">Poss Picks</a>{' · '}<a href="/contact.html">Contact</a>{' · '}<a href="/privacy.html">Privacy</a>{' · '}<a href="/terms.html">Terms</a>
         </p>
         <nav className="family-sites" aria-label="Family of sites">
           <p>
